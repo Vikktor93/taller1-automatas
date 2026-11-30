@@ -1,0 +1,14 @@
+# Casos públicos de hora.er   (S = se acepta, N = se rechaza)
+S 00:00
+S 09:05
+S 13:45
+S 19:59
+S 20:00
+S 23:59
+N 24:00
+N 29:00
+N 9:05
+N 12:60
+N 12-30
+N 1230
+N 12:3

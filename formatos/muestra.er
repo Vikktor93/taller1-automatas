@@ -1,0 +1,12 @@
+# muestra.er - Código de una muestra genética
+#
+# Lenguaje: la letra M, tres dígitos, un guion y la especie.
+#   - El número va de 001 a 999, siempre con tres dígitos (no existe 000).
+#   - La especie es una de las letras mayúsculas S (salmón), T (trucha)
+#     o C (chorito).
+# Válidas:   M042-S  M001-T  M999-C  M100-S
+# Inválidas: M000-S  M42-S  M0042-S  M042-X  m042-S  M042S
+#
+# Escribe tu ER en la primera línea que no sea comentario,
+# en sintaxis POSIX y SIN ^ ni $. Reemplaza la línea TODO.
+TODO

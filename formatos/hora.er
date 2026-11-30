@@ -1,0 +1,11 @@
+# hora.er - Hora en que se tomó la muestra, en formato de 24 horas
+#
+# Lenguaje: HH:MM, desde 00:00 hasta 23:59.
+#   - Siempre dos dígitos para la hora y dos para los minutos.
+#   - La hora va de 00 a 23 y los minutos de 00 a 59.
+# Válidas:   00:00  09:05  13:45  23:59
+# Inválidas: 24:00  9:05  12:60  12-30
+#
+# Escribe tu ER en la primera línea que no sea comentario,
+# en sintaxis POSIX y SIN ^ ni $. Reemplaza la línea TODO.
+TODO

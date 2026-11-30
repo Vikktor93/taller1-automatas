@@ -1,0 +1,9 @@
+# Ejecutables
+taller
+pruebas_publicas
+pruebas_ocultas
+*.o
+a.out
+
+# Configuración personal del editor
+.vscode/

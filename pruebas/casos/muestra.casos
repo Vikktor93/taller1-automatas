@@ -1,0 +1,14 @@
+# Casos públicos de muestra.er   (S = se acepta, N = se rechaza)
+S M042-S
+S M001-T
+S M999-C
+S M100-S
+S M010-T
+S M090-C
+N M000-S
+N M42-S
+N M0042-S
+N M042-X
+N m042-S
+N M042S
+N N042-S

@@ -1,0 +1,26 @@
+# Compila con -Werror y corre las pruebas públicas de cada parte.
+# Cada parte aparece como un check separado en GitHub.
+name: Pruebas del taller
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  parte:
+    name: Parte ${{ matrix.parte }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [A, B, C, F]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar sin advertencias (-Wall -Wextra -Werror)
+        run: make estricto
+      - name: Pruebas públicas de la Parte ${{ matrix.parte }}
+        run: ./pruebas_publicas ${{ matrix.parte }}
