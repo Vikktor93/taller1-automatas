@@ -1,23 +1,22 @@
-# Taller 1 de Programación - Cadenas, Lenguajes y Expresiones Regulares
+# Taller 1 de Autómatas - Cadenas, Lenguajes y Expresiones Regulares  
 
-Autómatas y Lenguajes Formales - Ingeniería Civil en Informática
-Universidad de Los Lagos - Docente: Victor Saldivia Vera
+Autómatas y Lenguajes Formales - Ingeniería Civil en Informática  
+Docente: Victor Saldivia Vera  
+Universidad de Los Lagos, Sede Chiloé
 
 El enunciado (contexto, partes, evaluación y condiciones) está en el PDF publicado en ULagos Virtual. Este README explica **cómo trabajar**: lean primero el flujo completo y luego sigan los pasos en orden.
 
----
+## Flujo de ejemplo para trabajar este Taller
 
-## El flujo en una mirada
-
-| Hora | Quién | Qué hacen |
-|---|---|---|
-| 10:30 | Integrante 1 | Crea el repositorio del equipo desde esta plantilla (paso 1) |
-| 10:35 | Integrante 1 | Agrega al compañero y al docente como colaboradores, y sube el enlace a ULagos Virtual (paso 2) |
-| 10:40 | Integrante 2 | Acepta la invitación (paso 3) |
-| 10:45 | Ambos | Clonan el repositorio y compilan (paso 4) |
-| 10:45 - 12:45 | Ambos | Trabajan: editar, probar, `commit`, `pull`, `push` (pasos 5 y 6) |
-| 12:45 | Ambos | Último `push` y revisión en GitHub (paso 7) |
-| 13:00 | - | Cierre: se evalúa el último commit subido antes de esta hora |
+| Quién   | Qué hacen |
+|---|---|
+| Integrante 1 | Crea el repositorio del equipo desde esta plantilla (paso 1) |
+| Integrante 1 | Agrega al compañero y al docente como colaboradores, y sube el enlace a ULagos Virtual (paso 2) |
+| Integrante 2 | Acepta la invitación (paso 3) |
+| Ambos | Clonan el repositorio y compilan (paso 4) |
+| Ambos | Trabajan: editar, probar, `commit`, `pull`, `push` (pasos 5 y 6) |
+| Ambos | Último `push` y revisión en GitHub (paso 7) |
+| - | Cierre: se evalúa el último commit subido antes de esta hora |
 
 ---
 
@@ -59,7 +58,7 @@ Al principio **casi todas las pruebas fallan**: es lo esperado, porque las funci
 
 ## Paso 5 - Repartirse el trabajo
 
-Trabajen en **archivos distintos** para no tener conflictos. Una forma:
+Trabajen en **archivos distintos** para no tener conflictos. Una forma es la siguiente:
 
 | Integrante 1 | Integrante 2 |
 |---|---|
@@ -86,17 +85,16 @@ git push
 ```
 
 - Si `git pull` abre un editor para un mensaje de *merge*, guárdenlo y ciérrenlo (en nano: `Ctrl + X`).
-- Hagan commits **pequeños y frecuentes**: si algo sale mal a las 12:55, tendrán guardado lo anterior.
+- Hagan commits **pequeños y frecuentes**: si algo sale mal por ejemplo a las 12:55 hrs, tendrán guardado lo anterior.
 
-## Paso 7 - Antes de las 13:00
+## Paso 7 - Antes de las 13:00 hrs
 
 1. Hacer el último `git push`.
 2. Abrir el repositorio en GitHub y revisar que el último commit está ahí (y su hora).
 3. Revisar la pestaña **Actions**: debe haber cuatro checks (A, B, C y F). En verde, esa parte pasa todas sus pruebas públicas.
 
-Lo que **no** esté en GitHub a las 13:00 no se evalúa, aunque esté en su computador.
+Lo que **no** esté en GitHub a las 13:00 hrs no se evalúa, aunque esté en su computador.
 
----
 
 ## Los comandos de `make`
 
@@ -148,7 +146,7 @@ Los lenguajes se escriben separados por comas; `λ` es la cadena vacía y `∅` 
 | `ERROR: AddressSanitizer` | Escribieron fuera de un arreglo o falta el `'\0'`. El mensaje indica el archivo y la línea. |
 | En GitHub el check está en rojo pero en su computador pasa | Corran `make estricto`: en GitHub las advertencias cuentan como error. |
 
-## Estructura
+## Estructura del Taller
 
 ```
 .
